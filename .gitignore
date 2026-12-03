@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+log.html
+report.html
+output.xml
+tests/
+terraform.tfvars
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+.env
+.env1
